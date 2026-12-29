@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_simcc_model.pth",
+      "run": "po_simcc",
+      "sha256": "e435e5f3e918a98e33e6c4d3addac9aaac52260c7969608f811b196dd25962d0",
+      "mb": 5.4
+    }
+  ]
+}
