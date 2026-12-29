@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| SimCC | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.999 | 1 / 1 |
+| SimCC | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.999 | 5 / 5 |
 
 ## Method
 
@@ -27,6 +27,12 @@ Value: PCK@0.1 (joint within 10 % of the figure height).
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `po_simcc` | 0.999 | 0.613 | 0.812 | 0.993 -> 0.079 | pass |
+| 778 | `po_simcc_s778` | 1.000 | 0.612 | 0.812 | 0.969 -> 0.078 | pass |
+| 779 | `po_simcc_s779` | 0.999 | 0.613 | 0.813 | 0.990 -> 0.080 | pass |
+| 780 | `po_simcc_s780` | 1.000 | 0.612 | 0.812 | 0.953 -> 0.079 | pass |
+| 781 | `po_simcc_s781` | 0.999 | 0.614 | 0.814 | 0.942 -> 0.078 | pass |
+
+All 5 finished seeds: mean 0.999, range 0.999 - 1.000 (failed runs included).
 
 ![training loss](curve.png)
 
